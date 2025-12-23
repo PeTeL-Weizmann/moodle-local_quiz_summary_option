@@ -39,3 +39,5 @@ $string['summaryoption_mark'] = 'הסתרת "סימון" השאלה';
 $string['summaryoption_teacherdialog'] = 'הסתרת רב-שיח בין תלמיד למורה אודות שאלה';
 $string['summaryoption_question_name'] = 'הסתרת "שם השאלה"';
 $string['summaryoption_teamwork'] = 'הסתרת כפתור עבודה בצוות';
+$string['summaryoption_fixedmin'] = 'ביטול ערכים אקראיים בשאלת נוסחה';
+$string['summaryoption_fixedmin_help'] = 'ביטול ערכים אקראיים בשאלת נוסחה';

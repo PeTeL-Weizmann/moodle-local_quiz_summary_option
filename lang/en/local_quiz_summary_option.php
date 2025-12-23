@@ -40,3 +40,5 @@ $string['summaryoption_teacherdialog'] = 'Disable dialog between student and tea
 $string['summaryoption_question_name'] = 'Disable question name';
 $string['summaryoption_teamwork'] = 'Disable work in groups';
 $string['summaryoption_teamwork_help'] = 'Disable work in groups';
+$string['summaryoption_fixedmin'] = 'Disable random values in a formula question';
+$string['summaryoption_fixedmin_help'] = 'Disable random values in a formula question';

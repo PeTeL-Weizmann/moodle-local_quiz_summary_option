@@ -21,6 +21,7 @@ A simple local plugin that enables the option to hide summary of attempt page on
 
 | Moodle version        |       Branch     |  PHP  |
 |-----------------------|------------------|-------|
+| Moodle 4.5+           | petel-m45        | 8.3   |
 | Moodle 4.1+           | petel-m41        | 8.0   |
 | Moodle 3.9+           | MOODLE_39_STABLE | 7.2   |
 
